@@ -1,35 +1,27 @@
-# Enterprise Cafe Sales Dashboard & Analytics Suite
+# Café Sales Dashboard: 10,000 Orders in Excel
 
-## 📌 Project Overview
-This business intelligence solution maps localized revenue metrics, transactional trends, and operational KPIs into a presentation-ready interface to help franchise owners optimize performance. The end-to-end pipeline involved auditing and cleaning raw transaction registries and architecting an advanced financial layout tracking $88,952 in total revenue across 10,000 transactions.
+## Overview
+An Excel dashboard built on 10,000 café transactions ($88,952 in revenue). The raw data was cleaned in PostgreSQL first, then analysed and presented here so an owner can see how the business is doing and filter it themselves.
 
-## 📊 Interactive Dashboard Access
-👉 **[Click Here to Interact with the Live Cafe Sales Dashboard](https://1drv.ms/x/c/f397b496bd5cbbd3/IQCcb1l9IeD-T4J2F5Zt1QB9AarHoPe-fmoC6EDADXnitp4?e=TBUJwZ)** *(OneDrive Embedded View)*
+## View the dashboard
+- [Excel dashboard (OneDrive)](https://1drv.ms/x/c/f397b496bd5cbbd3/IQCcb1l9IeD-T4J2F5Zt1QB9AarHoPe-fmoC6EDADXnitp4?e=TBUJwZ)
+- [Looker Studio version](https://datastudio.google.com/s/p9mWXOCa5us)
 
----
+## Tools
+- Excel: pivot tables, slicers, combination charts
+- PostgreSQL (pgAdmin4): data cleaning and analysis, in separate repos on my GitHub
+- Looker Studio: the executive version of the dashboard
 
-## 🛠️ Tech Stack & Key Analytics Concepts Used
-* **Analytics Engine:** Advanced Excel Dashboard Engineering, Power Query & Pivot Tables
-* **Data Visualization:** Interactive UI/UX Layout Design, Dynamic Slicers, Dual-Axis Combination Charts
-* **Statistical Frameworks:** Pareto Analysis (80/20 Rule), Trend Modeling, Customer Spending Classification
+## What the dashboard shows
+- **Headline numbers:** $88,952 revenue, 10,000 orders, $8.90 average order.
+- **Which products matter:** a Pareto chart of revenue by product, with a cumulative percentage line. Salad is the top seller at $19,050, followed by Sandwich and Smoothie.
+- **When people buy:** a monthly revenue trend and revenue by day of the week.
+- **How people spend:** orders grouped into low, medium and high spend.
+- **Six slicers:** month, day, item, location (instore or takeaway), payment method and spend category, so anyone can filter the numbers without asking for a new report.
 
----
+## Why it's useful
+The owner can see which items bring in the money, which days are busiest and how customers pay. They can use that to decide what to stock and how to plan staffing.
 
-## 🚀 Key Insights & Analytical Achievements
-
-* **Inventory & Revenue Targeting (Pareto Framework):** Engineered an advanced Pareto analysis framework ("Revenue Contribution By Product") combining a cumulative percentage trend line with localized product itemization (Salad, Sandwich, Smoothie) to isolate the core high-margin products driving the highest revenue yields.
-* **Operational Flow & Trend Mapping:** Formulated top-level KPI metrics tracking transaction fluctuations alongside daily/weekly intervals, proving that weekends (Friday & Saturday) yielded peak performance with an overall average ticket spend value of $8.90.
-* **Advanced Multi-Tiered Filtering:** Implemented a robust 6-tier interactive slicing system (including Timeframes, Location Type, Payment Method, and Spend Categories) using advanced spreadsheet filtering logic to isolate user-driven metrics instantly.
-* **Customer Behavior Segmentation:** Grouped customer transactions into defined high, medium, and low spending brackets to assist management in optimizing targeted marketing initiatives.
-
----
-
-## 🎯 Business Impact & Value Delivered
-By converting fragmented cash-register logs into an automated financial dashboard, this project bridges the gap between raw backend transaction logs and real-world franchise management. Stakeholders can immediately detect peak revenue hours to balance employee staffing, monitor shifting customer ticket averages, and protect baseline profit margins by ordering stock based on high-performing item trends.
-
----
-
-## 📬 Contact & Collaboration
-* **Developer:** Muideen Abiodun Ogunlowo
-* **Email:** ogunlowomuideenabiodun@gmail.com
-* **Timezone:** Fully aligned with UK & Central European Time (Zero Timezone Friction)
+## About
+Built by Muideen Abiodun Ogunlowo, Ibadan, Nigeria (WAT, UTC+1).
+Email: ogunlowomuideenabiodun@gmail.com
